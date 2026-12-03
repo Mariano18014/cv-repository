@@ -60,3 +60,12 @@ nav a::after {
 nav a:hover::after {
   width: 100%;
 }
+
+/* Link of the section currently on screen: same look as the hover state. */
+nav a.is-active {
+  color: #e5e7eb;
+}
+
+nav a.is-active::after {
+  width: 100%;
+}
