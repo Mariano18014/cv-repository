@@ -6,6 +6,7 @@ function Navbar () {
             <a href="#home">Inicio</a>
             <a href="#about-me">Sobre mi</a>
             <a href="#experience">Experiencia</a>
+            <a href="#education">Formación</a>
             <a href="#technology">Tecnologias</a>
             <a href="#contact-networks">Contacto / Redes</a>
         </nav>

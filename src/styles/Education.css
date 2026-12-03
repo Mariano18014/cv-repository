@@ -1,0 +1,124 @@
+#education {
+  padding: 6rem 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background:
+    radial-gradient(
+      circle at bottom,
+      rgba(34, 197, 94, 0.05),
+      transparent 30%
+    ),
+    #0b0f0e;
+
+  color: #e5e7eb;
+
+  text-align: center;
+}
+
+#education h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 3rem;
+
+  position: relative;
+  display: inline-block;
+}
+
+#education h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+
+  width: 60%;
+  height: 3px;
+
+  background-color: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.6);
+  border-radius: 2px;
+}
+
+#education .education-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+
+  width: 100%;
+  max-width: 850px;
+}
+
+#education .education-card {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 1.5rem;
+  border-radius: 16px;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  text-align: left;
+
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+#education .education-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(34, 197, 94, 0.3);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.25),
+    0 0 12px rgba(34, 197, 94, 0.12);
+}
+
+#education .education-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+
+  margin-bottom: 1rem;
+}
+
+#education .education-type {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+
+  color: #9ca3af;
+}
+
+#education .education-status {
+  padding: 0.2rem 0.7rem;
+
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.15);
+  border-radius: 999px;
+
+  color: #22c55e;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+#education h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #22c55e;
+}
+
+#education .education-details {
+  display: block;
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+@media (max-width: 640px) {
+  #education {
+    padding: 5rem 1rem;
+  }
+}
