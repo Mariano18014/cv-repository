@@ -6,9 +6,9 @@ function AboutMe() {
             <h2>Sobre mí</h2>
 
             <p>
-                Soy Analista de Sistemas orientado al área del 
-                <strong> desarrollo backend</strong>, con interés en la creación de 
-                <strong> APIs REST</strong> y el manejo de bases de datos.
+                Soy Analista de Sistemas y <strong>Desarrollador Fullstack</strong>,
+                orientado principalmente al <strong>backend</strong>, con experiencia en la creación de
+                <strong> APIs REST</strong>, el manejo de bases de datos y el desarrollo de interfaces web y móviles.
             </p>
 
             <p>
