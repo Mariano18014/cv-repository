@@ -9,6 +9,19 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* The navbar is fixed and 70px tall (see Navbar.css). When a section is reached from a link,
+   it stops 80px from the top, so it starts below the navbar instead of underneath it. */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Smooth scrolling only for people who have not asked their system to reduce motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 * {
   margin: 0;
   padding: 0;
