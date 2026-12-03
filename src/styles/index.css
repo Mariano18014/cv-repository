@@ -22,6 +22,14 @@ section {
   }
 }
 
+/* Keyboard focus ring for every link and button. :focus-visible only shows it when navigating
+   with the keyboard (Tab), not when clicking with the mouse. The outline follows each element's
+   own rounded corners, so buttons keep their shape. */
+:focus-visible {
+  outline: 2px solid #22c55e;
+  outline-offset: 4px;
+}
+
 * {
   margin: 0;
   padding: 0;
