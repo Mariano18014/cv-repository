@@ -1,4 +1,6 @@
 import '../styles/ContactNetworks.css'
+import DownloadCvButton from '../components/DownloadCvButton'
+import contact from '../data/contact'
 
 function ContactNetworks() {
     return (
@@ -10,7 +12,7 @@ function ContactNetworks() {
             <div className="contact-links">
                 <a
                     className="contact-link"
-                    href="https://www.linkedin.com/in/mariano-hasan"
+                    href={contact.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                 >
@@ -22,7 +24,7 @@ function ContactNetworks() {
 
                 <a
                     className="contact-link"
-                    href="https://github.com/Mariano18014"
+                    href={contact.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                 >
@@ -32,12 +34,14 @@ function ContactNetworks() {
                     GitHub
                 </a>
 
-                <a className="contact-link" href="mailto:hasanmariano27@gmail.com">
+                <a className="contact-link" href={`mailto:${contact.email}`}>
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h15A1.5 1.5 0 0 1 21 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-13zm2.1.5 6.9 5.6 6.9-5.6H5.1zM19 7.4l-6.6 5.36a1.5 1.5 0 0 1-1.88 0L4 7.4V18h15V7.4z" />
                     </svg>
-                    hasanmariano27@gmail.com
+                    {contact.email}
                 </a>
+
+                <DownloadCvButton className="contact-link" />
             </div>
         </section>
     )

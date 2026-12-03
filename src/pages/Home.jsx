@@ -1,21 +1,26 @@
 import '../styles/Home.css'
+import DownloadCvButton from '../components/DownloadCvButton'
+import RichText from '../components/RichText'
+import profile from '../data/profile'
 
 function Home() {
     return (
         <section id="home">
-            <h1>Mariano Hasan</h1>
+            <h1>{profile.name}</h1>
 
-            <h2>Desarrollador Fullstack · Orientado a Backend</h2>
+            <h2>{profile.title}</h2>
 
             <p>
-                Desarrollador <strong>fullstack</strong> con foco en el <strong>backend</strong>:
-                creación de <strong>APIs REST</strong>, manejo de bases de datos e interfaces web,
-                construyendo soluciones para seguir creciendo profesionalmente en el área IT.
+                <RichText segments={profile.introduction} />
             </p>
 
-            <a href="#experience" className="btn-experience">
-                Ver proyectos
-            </a>
+            <div className="home-actions">
+                <DownloadCvButton className="btn-download-cv" />
+
+                <a href="#experience" className="btn-experience">
+                    Ver proyectos
+                </a>
+            </div>
         </section>
     )
 }

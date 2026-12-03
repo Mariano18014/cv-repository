@@ -1,0 +1,15 @@
+/* Base for the "Descargar CV" <button>: makes it look like the section's link buttons.
+   Colors, padding and borders come from the class each section passes in. */
+.download-cv-button {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+
+  cursor: pointer;
+}
+
+.download-cv-button:disabled {
+  opacity: 0.7;
+
+  cursor: progress;
+}
