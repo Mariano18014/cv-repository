@@ -20,7 +20,8 @@
 }
 
 #about-me p {
-  max-width: 800px;
+  /* ~68 characters per line: comfortable to read (lines over ~80 lose the eye). */
+  max-width: 68ch;
 
   margin-bottom: 1.5rem;
   padding: 1.2rem 1.5rem;
@@ -35,8 +36,6 @@
   border: 1px solid rgba(255, 255, 255, 0.06);
 
   border-radius: 16px;
-
-  backdrop-filter: blur(10px);
 }
 
 #about-me strong {

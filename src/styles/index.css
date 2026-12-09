@@ -62,6 +62,19 @@ html, body {
   background-color: var(--color-bg);
 }
 
+/* Headings split into lines of similar length; body text avoids leaving one word alone on its last line.
+   Browsers without support simply wrap as usual. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
 /* Links take their color from each section's own styles instead of the browser's default blue/purple. */
 a {
   font-weight: 500;
