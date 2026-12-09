@@ -33,7 +33,7 @@ nav a {
   font-weight: 500;
   letter-spacing: 0.5px;
 
-  color: #9ca3af;
+  color: var(--color-text-muted);
 
   padding: 4px 0;
 
@@ -42,7 +42,7 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-  color: #e5e7eb;
+  color: var(--color-text);
 }
 
 /* Wider than the global focus ring (index.css) so it surrounds the green underline instead of cutting through it. */
@@ -60,7 +60,7 @@ nav a::after {
   width: 0;
   height: 2px;
 
-  background-color: #22c55e;
+  background-color: var(--color-accent);
   box-shadow: 0 0 8px rgba(34, 197, 94, 0.6);
 
   border-radius: 2px;
@@ -75,7 +75,7 @@ nav a:focus-visible::after {
 
 /* Link of the section currently on screen: same look as the hover state. */
 nav a.is-active {
-  color: #e5e7eb;
+  color: var(--color-text);
 }
 
 nav a.is-active::after {
@@ -96,7 +96,7 @@ nav a.is-active::after {
   border: 1px solid rgba(34, 197, 94, 0.25);
   border-radius: 10px;
 
-  color: #e5e7eb;
+  color: var(--color-text);
 
   cursor: pointer;
 }
@@ -136,7 +136,7 @@ nav a.is-active::after {
 
     padding: 2rem 1.5rem;
 
-    background-color: #0b0f0e;
+    background-color: var(--color-bg);
     border-bottom: 1px solid rgba(34, 197, 94, 0.15);
   }
 

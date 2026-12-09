@@ -11,49 +11,22 @@
   background: linear-gradient(
     to bottom,
     #111827,
-    #0b0f0e
+    var(--color-bg)
   );
 
-  color: #e5e7eb;
+  color: var(--color-text);
 
   text-align: center;
 }
 
-#contact-networks h2 {
-  font-size: 2.4rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
-
-  position: relative;
-  display: inline-block;
-
-  letter-spacing: 1px;
-}
-
-#contact-networks h2::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: -10px;
-  transform: translateX(-50%);
-
-  width: 70%;
-  height: 3px;
-
-  background: #22c55e;
-  border-radius: 999px;
-
-  box-shadow: 0 0 12px rgba(34, 197, 94, 0.7);
-}
-
 #contact-networks p {
   max-width: 600px;
-  margin: 1.5rem 0 3rem;
+  margin: 0 0 3rem;
 
   font-size: 1.05rem;
   line-height: 1.8;
 
-  color: #9ca3af;
+  color: var(--color-text-muted);
 }
 
 #contact-networks .contact-links {
@@ -84,7 +57,7 @@
   font-weight: 600;
   letter-spacing: 0.5px;
 
-  color: #22c55e;
+  color: var(--color-accent);
 
   backdrop-filter: blur(10px);
 
@@ -100,8 +73,8 @@
 }
 
 #contact-networks .contact-link:hover {
-  background-color: #22c55e;
-  color: #0b0f0e;
+  background-color: var(--color-accent);
+  color: var(--color-bg);
 
   transform: translateY(-3px);
 

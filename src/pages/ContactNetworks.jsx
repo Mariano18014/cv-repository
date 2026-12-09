@@ -1,11 +1,12 @@
 import '../styles/ContactNetworks.css'
+import SectionTitle from '../components/SectionTitle'
 import DownloadCvButton from '../components/DownloadCvButton'
 import contact from '../data/contact'
 
 function ContactNetworks() {
     return (
         <section id="contact-networks">
-            <h2>Contacto / Redes</h2>
+            <SectionTitle>Contacto / Redes</SectionTitle>
 
             <p>¿Tenés una propuesta o querés charlar? Escribime por cualquiera de estos medios.</p>
 

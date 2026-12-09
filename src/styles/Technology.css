@@ -13,43 +13,11 @@
       rgba(34, 197, 94, 0.05),
       transparent 30%
     ),
-    #0b0f0e;
+    var(--color-bg);
 
-  color: #e5e7eb;
+  color: var(--color-text);
 
   text-align: center;
-}
-
-#technology h2 {
-  font-size: 2.4rem;
-  font-weight: 700;
-
-  margin-bottom: 4rem;
-
-  position: relative;
-  display: inline-block;
-
-  letter-spacing: 1px;
-}
-
-#technology h2::after {
-  content: "";
-
-  position: absolute;
-
-  left: 50%;
-  bottom: -10px;
-
-  transform: translateX(-50%);
-
-  width: 70%;
-  height: 3px;
-
-  background: #22c55e;
-
-  border-radius: 999px;
-
-  box-shadow: 0 0 12px rgba(34, 197, 94, 0.7);
 }
 
 #technology .tech-category {
@@ -86,7 +54,7 @@
 
   margin-bottom: 1.5rem;
 
-  color: #22c55e;
+  color: var(--color-accent);
 
   text-align: left;
 }
@@ -136,10 +104,6 @@
 
   #technology .tech-category {
     padding: 1.5rem;
-  }
-
-  #technology h2 {
-    font-size: 2rem;
   }
 
   #technology h3 {

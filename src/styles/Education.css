@@ -11,35 +11,11 @@
       rgba(34, 197, 94, 0.05),
       transparent 30%
     ),
-    #0b0f0e;
+    var(--color-bg);
 
-  color: #e5e7eb;
+  color: var(--color-text);
 
   text-align: center;
-}
-
-#education h2 {
-  font-size: 2rem;
-  font-weight: 600;
-  margin-bottom: 3rem;
-
-  position: relative;
-  display: inline-block;
-}
-
-#education h2::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: -8px;
-  transform: translateX(-50%);
-
-  width: 60%;
-  height: 3px;
-
-  background-color: #22c55e;
-  box-shadow: 0 0 8px rgba(34, 197, 94, 0.6);
-  border-radius: 2px;
 }
 
 #education .education-list {
@@ -90,7 +66,7 @@
   letter-spacing: 0.5px;
   text-transform: uppercase;
 
-  color: #9ca3af;
+  color: var(--color-text-muted);
 }
 
 #education .education-status {
@@ -100,7 +76,7 @@
   border: 1px solid rgba(34, 197, 94, 0.15);
   border-radius: 999px;
 
-  color: #22c55e;
+  color: var(--color-accent);
   font-size: 0.8rem;
   font-weight: 500;
 }
@@ -108,13 +84,13 @@
 #education h3 {
   font-size: 1.2rem;
   margin-bottom: 0.5rem;
-  color: #22c55e;
+  color: var(--color-accent);
 }
 
 #education .education-details {
   display: block;
   font-size: 0.95rem;
-  color: #9ca3af;
+  color: var(--color-text-muted);
 }
 
 @media (max-width: 640px) {

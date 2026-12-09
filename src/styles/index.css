@@ -1,5 +1,16 @@
+/* Design tokens: the site's colors and font live here, so every section uses the same values.
+   Change a color once here and it changes everywhere. */
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --color-bg: #0b0f0e;
+  --color-text: #e5e7eb;
+  --color-text-muted: #9ca3af;
+  --color-accent: #22c55e;
+  --color-accent-hover: #16a34a;
+
+  /* Inter is loaded in index.html; the system font is only a fallback while it downloads. */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--font-sans);
   line-height: 1.5;
   font-weight: 400;
 
@@ -26,7 +37,7 @@ section {
    with the keyboard (Tab), not when clicking with the mouse. The outline follows each element's
    own rounded corners, so buttons keep their shape. */
 :focus-visible {
-  outline: 2px solid #22c55e;
+  outline: 2px solid var(--color-accent);
   outline-offset: 4px;
 }
 
@@ -39,23 +50,12 @@ section {
 html, body {
   width: 100%;
   overflow-x: hidden;
-  background-color: #0b0f0e;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--color-bg);
 }
 
-body {
-  font-family: 'Inter', sans-serif;
-  margin: 0;
-  background-color: #0b0f0e;
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-}
-
+/* Links take their color from each section's own styles instead of the browser's default blue/purple. */
 a {
   font-weight: 500;
-  color: #646cff;
+  color: inherit;
   text-decoration: none;
-}
-
-a:hover {
-  color: #535bf2;
 }

@@ -1,11 +1,12 @@
 import '../styles/Experience.css'
+import SectionTitle from '../components/SectionTitle'
 import ExperienceCard from '../components/ExperienceCard'
 import experience from '../data/experience'
 
 function Experience() {
     return (
         <section id="experience">
-            <h2>Experiencia</h2>
+            <SectionTitle>Experiencia</SectionTitle>
 
             <div className="experience-list">
                 {experience.map((job) => (
