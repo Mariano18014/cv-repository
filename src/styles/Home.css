@@ -37,7 +37,7 @@
     0 0 18px rgba(34, 197, 94, 0.15);
 }
 
-#home h2 {
+#home .home-title {
   font-size: 1.2rem;
   font-weight: 600;
 
@@ -49,7 +49,7 @@
   margin-bottom: 0.5rem;
 }
 
-#home p {
+#home .home-intro {
   max-width: 700px;
 
   font-size: 1.08rem;

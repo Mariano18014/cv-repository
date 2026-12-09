@@ -1,8 +1,10 @@
 // Button that opens and closes the navbar links on small screens (hidden on desktop by CSS).
 // aria-expanded and aria-controls tell screen readers whether the menu is open and which element it controls.
-function NavbarMenuButton({ isOpen, menuId, onClick }) {
+// ref: lets the navbar move keyboard focus back to this button (React 19 passes ref as a prop).
+function NavbarMenuButton({ ref, isOpen, menuId, onClick }) {
     return (
         <button
+            ref={ref}
             type="button"
             className="navbar-menu-button"
             aria-expanded={isOpen}

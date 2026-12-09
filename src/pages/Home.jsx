@@ -8,9 +8,10 @@ function Home() {
         <section id="home">
             <h1>{profile.name}</h1>
 
-            <h2>{profile.title}</h2>
+            {/* A paragraph, not a heading: it describes the name above instead of starting a section. */}
+            <p className="home-title">{profile.title}</p>
 
-            <p>
+            <p className="home-intro">
                 <RichText segments={profile.introduction} />
             </p>
 

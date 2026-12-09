@@ -1,0 +1,26 @@
+/* Off screen above the top edge until focused; then it slides into view over the navbar. */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1001;
+
+  padding: 0.7rem 1.2rem;
+
+  background-color: var(--color-accent);
+  border-radius: 10px;
+
+  color: var(--color-bg);
+  font-weight: 600;
+
+  transform: translateY(-200%);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+/* The skip target receives focus only to move the reading position; it needs no visible ring. */
+main:focus {
+  outline: none;
+}
