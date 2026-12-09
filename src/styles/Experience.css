@@ -14,52 +14,134 @@
   text-align: center;
 }
 
-#experience .experience-list {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
+/* Timeline: a vertical rail on the left with one dot per job. The left padding leaves room for the rail. */
+#experience .timeline {
+  position: relative;
 
   width: 100%;
-  max-width: 850px;
-}
+  max-width: 760px;
 
-#experience article {
-  background: rgba(255, 255, 255, 0.03);
-  padding: 2rem;
-  border-radius: 16px;
+  padding-left: 2.5rem;
 
-  border: 1px solid rgba(255, 255, 255, 0.06);
-
-  width: 100%;
-
+  list-style: none;
   text-align: left;
-
-  backdrop-filter: blur(10px);
 }
 
-#experience h3 {
-  font-size: 1.3rem;
+/* The rail: green at the top (the current job) fading to gray towards the oldest one. */
+#experience .timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 7px;
+
+  width: 2px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(34, 197, 94, 0.6),
+    rgba(255, 255, 255, 0.08)
+  );
+  border-radius: 999px;
+}
+
+#experience .timeline-item {
+  position: relative;
+
+  padding-bottom: 3.5rem;
+}
+
+#experience .timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+/* Dot centered on the rail (rail center = 8px from the list's left edge). Past jobs: hollow. */
+#experience .timeline-dot {
+  position: absolute;
+  top: 0.2rem;
+  left: -2.5rem;
+
+  width: 16px;
+  height: 16px;
+
+  background-color: var(--color-bg);
+  border: 2px solid rgba(34, 197, 94, 0.5);
+  border-radius: 50%;
+}
+
+/* Current job: filled dot with a soft ring. */
+#experience .is-current .timeline-dot {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.15);
+}
+
+#experience .timeline-date {
   margin-bottom: 0.5rem;
-  color: var(--color-accent);
-}
 
-#experience span {
-  display: block;
-  margin-bottom: 1.5rem;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+
   color: var(--color-text-muted);
 }
 
-#experience ul {
-  padding-left: 1.2rem;
+#experience .is-current .timeline-date {
+  color: var(--color-accent);
 }
 
-#experience li {
-  margin-bottom: 0.8rem;
-  line-height: 1.6;
+#experience .timeline-item h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+
   color: var(--color-text);
 }
 
-#experience li::marker {
+#experience .timeline-company {
+  margin-top: 0.25rem;
+
+  font-size: 1rem;
+  font-weight: 500;
+
   color: var(--color-accent);
+}
+
+#experience .timeline-tasks {
+  margin-top: 1.1rem;
+  padding-left: 1.1rem;
+
+  /* Nested inside the timeline <ol>, so browsers would default to hollow circles. */
+  list-style-type: disc;
+}
+
+#experience .timeline-tasks li {
+  margin-bottom: 0.55rem;
+
+  line-height: 1.65;
+
+  color: #cbd5e1;
+}
+
+#experience .timeline-tasks li:last-child {
+  margin-bottom: 0;
+}
+
+#experience .timeline-tasks li::marker {
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 640px) {
+  #experience {
+    padding: 5rem 1rem;
+  }
+
+  #experience .timeline {
+    padding-left: 2rem;
+  }
+
+  #experience .timeline-dot {
+    left: -2rem;
+  }
 }

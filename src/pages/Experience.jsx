@@ -1,18 +1,19 @@
 import '../styles/Experience.css'
 import SectionTitle from '../components/SectionTitle'
-import ExperienceCard from '../components/ExperienceCard'
+import ExperienceTimelineItem from '../components/ExperienceTimelineItem'
 import experience from '../data/experience'
 
+// <ol>: the jobs are an ordered sequence (most recent first), so screen readers announce them as such.
 function Experience() {
     return (
         <section id="experience">
             <SectionTitle>Experiencia</SectionTitle>
 
-            <div className="experience-list">
+            <ol className="timeline">
                 {experience.map((job) => (
-                    <ExperienceCard key={job.company} job={job} />
+                    <ExperienceTimelineItem key={job.company} job={job} />
                 ))}
-            </div>
+            </ol>
         </section>
     )
 }
