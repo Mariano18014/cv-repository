@@ -10,7 +10,7 @@
 
   background: linear-gradient(
     to bottom,
-    #111827,
+    var(--color-bg-raised),
     var(--color-bg)
   );
 
@@ -48,9 +48,9 @@
   padding: 0.95rem 2rem;
   min-width: 220px;
 
-  background: rgba(34, 197, 94, 0.08);
+  background: var(--color-accent-tint);
 
-  border: 1px solid rgba(34, 197, 94, 0.4);
+  border: 1px solid var(--color-accent-border);
   border-radius: 12px;
 
   text-decoration: none;

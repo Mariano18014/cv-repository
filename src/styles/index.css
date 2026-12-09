@@ -1,12 +1,28 @@
 /* Design tokens: the site's colors and font live here, so every section uses the same values.
    Change a color once here and it changes everywhere. */
 :root {
+  /* Backgrounds and surfaces */
   --color-bg: #0b0f0e;
+  --color-bg-raised: #111827;
+  --color-bg-translucent: rgba(11, 15, 14, 0.85);
+  --color-surface: rgba(255, 255, 255, 0.03);
+  --color-border: rgba(255, 255, 255, 0.06);
+
+  /* Text, from brightest to dimmest */
+  --color-text-strong: #f8fafc;
   --color-text: #e5e7eb;
+  --color-text-soft: #cbd5e1;
   --color-text-muted: #9ca3af;
+
+  /* Green accent and its transparent steps, from faintest to most visible */
   --color-accent: #22c55e;
   --color-accent-hover: #16a34a;
+  --color-accent-wash: rgba(34, 197, 94, 0.05);
+  --color-accent-tint: rgba(34, 197, 94, 0.08);
+  --color-accent-line: rgba(34, 197, 94, 0.15);
   --color-accent-soft: rgba(34, 197, 94, 0.16);
+  --color-accent-border: rgba(34, 197, 94, 0.4);
+  --color-accent-muted: rgba(34, 197, 94, 0.5);
 
   /* Motion: a strong ease-out feels instant on press; hover only fades colors. */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
