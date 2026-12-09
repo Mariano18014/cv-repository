@@ -1,19 +1,19 @@
 // Gets the plain names of a tech stack category (see src/data/technologyCategories.js).
-// "badge" categories store objects with a "name"; "text" categories already store plain strings.
+// "icon" categories store objects with a "name"; "text" categories already store plain strings.
 function getTechnologyNames(category) {
-    if (category.type === 'badge') {
-        const badgeNames = findBadgeNames(category.items)
-        return badgeNames
+    if (category.type === 'icon') {
+        const itemNames = findItemNames(category.items)
+        return itemNames
     }
 
     return category.items
 }
 
-function findBadgeNames(badges) {
+function findItemNames(items) {
     const names = []
 
-    for (const badge of badges) {
-        names.push(badge.name)
+    for (const item of items) {
+        names.push(item.name)
     }
 
     return names

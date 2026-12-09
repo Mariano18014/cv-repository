@@ -1,4 +1,4 @@
-import TechBadgeList from './TechBadgeList'
+import TechIconList from './TechIconList'
 import TechTextList from './TechTextList'
 
 function TechCategory({ category }) {
@@ -6,7 +6,7 @@ function TechCategory({ category }) {
         <div className="tech-category">
             <h3>{category.title}</h3>
 
-            {category.type === 'badge' && <TechBadgeList technologies={category.items} />}
+            {category.type === 'icon' && <TechIconList technologies={category.items} />}
             {category.type === 'text' && <TechTextList items={category.items} />}
         </div>
     )

@@ -1,45 +1,70 @@
 // Tech stack shown in the Technology section.
-// "badge" categories render shields.io badges; "text" categories render plain tags.
+// "icon" categories show each technology with its monochrome logo (from simple-icons); "text" categories show plain tags.
+
+import {
+    siNodedotjs,
+    siTypescript,
+    siExpress,
+    siOpenjdk,
+    siReact,
+    siNextdotjs,
+    siHtml5,
+    siCss,
+    siTailwindcss,
+    siFlutter,
+    siDart,
+    siPostgresql,
+    siDrizzle,
+    siMongodb,
+    siFirebase,
+    siGit,
+    siGithub,
+    siGitlab,
+    siPostman,
+    siJira,
+    siFigma,
+} from 'simple-icons'
+import { databaseIcon } from './customIcons'
 
 const technologyCategories = [
     {
         title: 'Backend',
-        type: 'badge',
+        type: 'icon',
         items: [
-            { name: 'Node.js', color: '339933', logo: 'nodedotjs', logoColor: 'white' },
-            { name: 'TypeScript', color: '3178C6', logo: 'typescript', logoColor: 'white' },
-            { name: 'Express.js', color: '000000', logo: 'express', logoColor: 'white' },
-            { name: 'Java', color: 'ED8B00', logo: 'openjdk', logoColor: 'white' },
+            { name: 'Node.js', icon: siNodedotjs },
+            { name: 'TypeScript', icon: siTypescript },
+            { name: 'Express.js', icon: siExpress },
+            { name: 'Java', icon: siOpenjdk },
         ],
     },
     {
         title: 'Frontend',
-        type: 'badge',
+        type: 'icon',
         items: [
-            { name: 'React', color: '20232A', logo: 'react', logoColor: '61DAFB' },
-            { name: 'Next.js', color: '000000', logo: 'nextdotjs', logoColor: 'white' },
-            { name: 'HTML5', color: 'E34F26', logo: 'html5', logoColor: 'white' },
-            { name: 'CSS3', color: '1572B6', logo: 'css', logoColor: 'white' },
-            { name: 'Tailwind CSS', color: '06B6D4', logo: 'tailwindcss', logoColor: 'white' },
+            { name: 'React', icon: siReact },
+            { name: 'Next.js', icon: siNextdotjs },
+            { name: 'HTML5', icon: siHtml5 },
+            { name: 'CSS3', icon: siCss },
+            { name: 'Tailwind CSS', icon: siTailwindcss },
         ],
     },
     {
         title: 'Mobile',
-        type: 'badge',
+        type: 'icon',
         items: [
-            { name: 'Flutter', color: '02569B', logo: 'flutter', logoColor: 'white' },
-            { name: 'Dart', color: '0175C2', logo: 'dart', logoColor: 'white' },
+            { name: 'Flutter', icon: siFlutter },
+            { name: 'Dart', icon: siDart },
         ],
     },
     {
         title: 'Base de datos',
-        type: 'badge',
+        type: 'icon',
         items: [
-            { name: 'PostgreSQL', color: '4169E1', logo: 'postgresql', logoColor: 'white' },
-            { name: 'Drizzle ORM', color: 'C5F74F', logo: 'drizzle', logoColor: 'black' },
-            { name: 'Microsoft SQL Server', color: 'CC2927', logo: 'microsoftsqlserver', logoColor: 'white' },
-            { name: 'MongoDB', color: '4EA94B', logo: 'mongodb', logoColor: 'white' },
-            { name: 'Firebase', color: 'DD2C00', logo: 'firebase', logoColor: 'white' },
+            { name: 'PostgreSQL', icon: siPostgresql },
+            { name: 'Drizzle ORM', icon: siDrizzle },
+            { name: 'Microsoft SQL Server', icon: databaseIcon },
+            { name: 'MongoDB', icon: siMongodb },
+            { name: 'Firebase', icon: siFirebase },
         ],
     },
     {
@@ -55,14 +80,14 @@ const technologyCategories = [
     },
     {
         title: 'Herramientas',
-        type: 'badge',
+        type: 'icon',
         items: [
-            { name: 'Git', color: 'F05032', logo: 'git', logoColor: 'white' },
-            { name: 'GitHub', color: '181717', logo: 'github', logoColor: 'white' },
-            { name: 'GitLab', color: 'FC6D26', logo: 'gitlab', logoColor: 'white' },
-            { name: 'Postman', color: 'FF6C37', logo: 'postman', logoColor: 'white' },
-            { name: 'Jira', color: '0052CC', logo: 'jira', logoColor: 'white' },
-            { name: 'Figma', color: 'F24E1E', logo: 'figma', logoColor: 'white' },
+            { name: 'Git', icon: siGit },
+            { name: 'GitHub', icon: siGithub },
+            { name: 'GitLab', icon: siGitlab },
+            { name: 'Postman', icon: siPostman },
+            { name: 'Jira', icon: siJira },
+            { name: 'Figma', icon: siFigma },
         ],
     },
     {
