@@ -87,19 +87,20 @@
 
   backdrop-filter: blur(10px);
 
-  transition: all 0.3s ease;
+  transition: var(--button-transition);
 }
 
-.btn-experience:hover {
-  background-color: var(--color-accent);
+/* Hover only with a real mouse: on touch screens it would stay "stuck" after a tap. */
+@media (hover: hover) and (pointer: fine) {
+  .btn-experience:hover {
+    background-color: var(--color-accent-soft);
+    border-color: var(--color-accent);
+  }
+}
 
-  color: var(--color-bg);
-
-  transform: translateY(-3px);
-
-  box-shadow:
-    0 0 18px rgba(34, 197, 94, 0.5),
-    0 10px 30px rgba(0, 0, 0, 0.3);
+/* Pressed: shrinks slightly, so the button feels like it heard the click. */
+.btn-experience:active {
+  transform: scale(0.97);
 }
 
 .home-actions {
@@ -132,7 +133,7 @@
 
   border-radius: 12px;
 
-  transition: all 0.3s ease;
+  transition: var(--button-transition);
 }
 
 .btn-download-cv svg {
@@ -143,15 +144,14 @@
   fill: currentColor;
 }
 
-.btn-download-cv:hover {
-  background-color: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
+@media (hover: hover) and (pointer: fine) {
+  .btn-download-cv:hover {
+    background-color: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
+  }
+}
 
-  color: var(--color-bg);
-
-  transform: translateY(-3px);
-
-  box-shadow:
-    0 0 18px rgba(34, 197, 94, 0.5),
-    0 10px 30px rgba(0, 0, 0, 0.3);
+/* No press effect while the PDF is being generated (the button is disabled then). */
+.btn-download-cv:active:not(:disabled) {
+  transform: scale(0.97);
 }

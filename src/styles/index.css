@@ -6,6 +6,15 @@
   --color-text-muted: #9ca3af;
   --color-accent: #22c55e;
   --color-accent-hover: #16a34a;
+  --color-accent-soft: rgba(34, 197, 94, 0.16);
+
+  /* Motion: a strong ease-out feels instant on press; hover only fades colors. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --button-transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    transform 160ms var(--ease-out);
 
   /* Inter is loaded in index.html; the system font is only a fallback while it downloads. */
   --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
