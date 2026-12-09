@@ -153,6 +153,16 @@ nav a.is-active::after {
 
   nav.is-menu-open .navbar-links {
     display: flex;
+
+    transition:
+      opacity 200ms var(--ease-out),
+      transform 200ms var(--ease-out);
+
+    /* Starting point of the transition when the panel appears (it was display: none). */
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
   }
 
   nav a {

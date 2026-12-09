@@ -155,3 +155,43 @@
 .btn-download-cv:active:not(:disabled) {
   transform: scale(0.97);
 }
+
+/* Entrance on page load: name, title, text and buttons rise in one after another
+   (non-uniform gaps feel less mechanical). "both" keeps them hidden during their delay. */
+@media (prefers-reduced-motion: no-preference) {
+  #home > * {
+    animation: hero-enter 700ms var(--ease-out) both;
+  }
+
+  #home > :nth-child(2) {
+    animation-delay: 80ms;
+  }
+
+  #home > :nth-child(3) {
+    animation-delay: 160ms;
+  }
+
+  #home > :nth-child(4) {
+    animation-delay: 260ms;
+  }
+}
+
+/* Reduced motion: only a short fade, no movement. */
+@media (prefers-reduced-motion: reduce) {
+  #home > * {
+    animation: hero-fade 300ms ease both;
+  }
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+  }
+}

@@ -1,3 +1,5 @@
+import './styles/Reveal.css'
+import useRevealOnScroll from './hooks/useRevealOnScroll'
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import AboutMe from './pages/AboutMe'
@@ -7,6 +9,8 @@ import Technology from './pages/Technology'
 import ContactNetworks from './pages/ContactNetworks'
 
 function App() {
+  useRevealOnScroll()
+
   return (
     <>
       <Navbar />

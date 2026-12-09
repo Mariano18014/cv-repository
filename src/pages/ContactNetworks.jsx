@@ -8,9 +8,9 @@ function ContactNetworks() {
         <section id="contact-networks">
             <SectionTitle>Contacto / Redes</SectionTitle>
 
-            <p>¿Tenés una propuesta o querés charlar? Escribime por cualquiera de estos medios.</p>
+            <p data-reveal style={{ '--reveal-order': 1 }}>¿Tenés una propuesta o querés charlar? Escribime por cualquiera de estos medios.</p>
 
-            <div className="contact-links">
+            <div className="contact-links" data-reveal style={{ '--reveal-order': 2 }}>
                 <a
                     className="contact-link"
                     href={contact.linkedinUrl}

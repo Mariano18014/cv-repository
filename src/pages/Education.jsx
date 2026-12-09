@@ -8,7 +8,7 @@ function Education() {
         <section id="education">
             <SectionTitle>Formación</SectionTitle>
 
-            <div className="education-list">
+            <div className="education-list" data-reveal>
                 {education.map((entry) => (
                     <EducationCard key={entry.name} entry={entry} />
                 ))}

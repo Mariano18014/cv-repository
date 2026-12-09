@@ -9,7 +9,7 @@ function AboutMe() {
             <SectionTitle>Sobre mí</SectionTitle>
 
             {profile.about.map((paragraph, index) => (
-                <p key={index}>
+                <p key={index} data-reveal style={{ '--reveal-order': index + 1 }}>
                     <RichText segments={paragraph} />
                 </p>
             ))}

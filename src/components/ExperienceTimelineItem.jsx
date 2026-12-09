@@ -6,7 +6,7 @@ function ExperienceTimelineItem({ job }) {
     const isCurrent = checkIsCurrentJob(job)
 
     return (
-        <li className={isCurrent ? 'timeline-item is-current' : 'timeline-item'}>
+        <li className={isCurrent ? 'timeline-item is-current' : 'timeline-item'} data-reveal>
             <span className="timeline-dot" aria-hidden="true" />
 
             <p className="timeline-date">{job.startDate} – {job.endDate}</p>

@@ -1,0 +1,27 @@
+/* Scroll entrance for elements marked with data-reveal (useRevealOnScroll adds data-revealed when seen).
+   --reveal-order (0, 1, 2...) staggers elements that enter the screen together, 70ms apart. */
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    transition:
+      opacity 600ms var(--ease-out),
+      transform 600ms var(--ease-out);
+    transition-delay: calc(var(--reveal-order, 0) * 70ms);
+  }
+
+  [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+/* Reduced motion: no movement, only a short fade. */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    transition: opacity 300ms ease;
+  }
+
+  [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+  }
+}
