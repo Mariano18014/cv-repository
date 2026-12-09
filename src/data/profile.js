@@ -9,7 +9,9 @@ const profile = {
     introduction: [
         'Desarrollador ',
         { strong: 'fullstack' },
-        ' con foco en el ',
+        ' especializado en ',
+        { strong: 'e-commerce' },
+        ', con foco en el ',
         { strong: 'backend' },
         ': creación de ',
         { strong: 'APIs REST' },
@@ -20,6 +22,8 @@ const profile = {
         [
             'Soy Analista de Sistemas y ',
             { strong: 'Desarrollador Fullstack' },
+            ' especializado en ',
+            { strong: 'e-commerce' },
             ', orientado principalmente al ',
             { strong: 'backend' },
             ', con experiencia en la creación de ',
