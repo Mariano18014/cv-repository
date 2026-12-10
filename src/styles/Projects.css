@@ -1,0 +1,210 @@
+/* Starts in the raised tone where About ends and fades back to the base background,
+   so the two sections join without a visible edge. */
+#projects {
+  padding: 6rem 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-raised),
+    var(--color-bg)
+  );
+
+  color: var(--color-text);
+}
+
+#projects .project-list {
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Screenshots on the left, details on the right; stacked on narrow screens (see the media query). */
+#projects .project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+
+  padding: 2rem;
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
+
+/* Gallery */
+#projects .project-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+
+#projects .project-gallery-main {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+#projects .project-gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+
+  margin-top: 0.75rem;
+}
+
+#projects .project-gallery-thumb {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+
+  padding: 0;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  color: var(--color-text-muted);
+  font: inherit;
+  font-size: 0.8rem;
+
+  transition: var(--button-transition);
+}
+
+#projects .project-gallery-thumb img {
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+
+  transition: border-color 200ms ease;
+}
+
+/* The thumbnail being shown gets a green border and brighter label. */
+#projects .project-gallery-thumb[aria-pressed="true"] {
+  color: var(--color-accent);
+}
+
+#projects .project-gallery-thumb[aria-pressed="true"] img {
+  border-color: var(--color-accent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #projects .project-gallery-thumb:hover img {
+    border-color: var(--color-accent-border);
+  }
+
+  #projects .project-gallery-thumb[aria-pressed="true"]:hover img {
+    border-color: var(--color-accent);
+  }
+}
+
+#projects .project-gallery-thumb:active {
+  transform: scale(0.97);
+}
+
+/* Details */
+#projects .project-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+
+  margin-bottom: 0.75rem;
+}
+
+#projects .project-type {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+
+  color: var(--color-text-muted);
+}
+
+#projects .project-status {
+  padding: 0.2rem 0.7rem;
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+#projects h3 {
+  margin-bottom: 0.75rem;
+
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text-strong);
+}
+
+#projects .project-summary {
+  margin-bottom: 1.25rem;
+
+  color: var(--color-text-soft);
+  line-height: 1.6;
+}
+
+#projects .project-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  margin-bottom: 1.5rem;
+  padding-left: 1.1rem;
+
+  color: var(--color-text-soft);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+#projects .project-highlights li::marker {
+  color: var(--color-accent);
+}
+
+#projects .project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  list-style: none;
+}
+
+#projects .project-stack li {
+  padding: 0.3rem 0.75rem;
+
+  background: var(--color-accent-tint);
+  border: 1px solid var(--color-accent-line);
+  border-radius: 999px;
+
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  #projects .project-card {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  #projects {
+    padding: 5rem 1rem;
+  }
+
+  #projects .project-card {
+    padding: 1.25rem;
+  }
+
+  #projects .project-gallery-thumbs {
+    gap: 0.5rem;
+  }
+}

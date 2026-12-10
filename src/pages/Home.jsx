@@ -18,7 +18,7 @@ function Home() {
             <div className="home-actions">
                 <DownloadCvButton className="btn-download-cv" />
 
-                <a href="#experience" className="btn-experience">
+                <a href="#projects" className="btn-experience">
                     Ver proyectos
                 </a>
             </div>

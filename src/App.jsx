@@ -4,6 +4,7 @@ import SkipLink from './components/SkipLink'
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import AboutMe from './pages/AboutMe'
+import Projects from './pages/Projects'
 import Experience from './pages/Experience'
 import Education from './pages/Education'
 import Technology from './pages/Technology'
@@ -24,6 +25,7 @@ function App() {
       <main id={MAIN_CONTENT_ID} tabIndex={-1}>
         <Home />
         <AboutMe />
+        <Projects />
         <Experience />
         <Education />
         <Technology />
