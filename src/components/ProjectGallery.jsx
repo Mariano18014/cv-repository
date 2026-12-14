@@ -12,7 +12,7 @@ function ProjectGallery({ screenshots }) {
                 className="project-gallery-main"
                 src={selected.src}
                 alt={selected.alt}
-                width="1424"
+                width="1440"
                 height="900"
                 loading="lazy"
             />
@@ -26,7 +26,7 @@ function ProjectGallery({ screenshots }) {
                         aria-pressed={index === selectedIndex}
                         onClick={() => setSelectedIndex(index)}
                     >
-                        <img src={screenshot.src} alt="" width="1424" height="900" loading="lazy" />
+                        <img src={screenshot.src} alt="" width="1440" height="900" loading="lazy" />
                         <span>{screenshot.label}</span>
                     </button>
                 ))}
